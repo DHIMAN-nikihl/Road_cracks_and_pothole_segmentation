@@ -131,3 +131,7 @@ Tests use synthetic images generated in code, so no photo files are required.
 - Store upload history (for example MongoDB).
 - Evaluate against a labelled dataset (precision, recall, IoU).
 - Compare with a machine-learning model.
+
+
+# Road_cracks_and_pothole_segmentation
+Digital Image Processing project using React, FastAPI, and OpenCV
