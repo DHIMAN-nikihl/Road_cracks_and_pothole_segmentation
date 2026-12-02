@@ -1,0 +1,18 @@
+
+services:
+  backend:
+    build: ./backend
+    container_name: road-damage-backend
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_BASE_URL: http://localhost:8000
+    container_name: road-damage-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
